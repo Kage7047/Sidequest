@@ -1,5 +1,7 @@
 # Sidequest
 
+[![ci](https://github.com/Kage7047/Sidequest/actions/workflows/deploy.yml/badge.svg)](https://github.com/Kage7047/Sidequest/actions/workflows/deploy.yml)
+
 Your life, on the same page. Sidequest is a small, private shared planner for two partners. It is an Astro static site that talks directly to Supabase Auth and the existing PostgreSQL tables. PostgreSQL row-level security remains the authorization boundary.
 
 ![Sidequest Today view, with the fictional demo data](docs/today.png)
@@ -98,7 +100,7 @@ The GitHub Actions workflow runs both checks before deployment. The PWA service 
 
 - Supabase Authentication URL Configuration must include the Pages redirect URL above; otherwise email confirmation may not return to the app. Real account flows need to be confirmed with both partners' accounts.
 - Background push delivery is best effort and the scheduled poll runs every five minutes; operating-system notification settings still apply.
-- Calendar has week and month views, colours per person, partner "busy" blocks and tasks with due dates. There are no recurring events or offline event editing.
+- Calendar has week and month views, colours per person, partner "busy" blocks and tasks with due dates. There is no offline event editing.
 - Phone calendar sync is one-way (Sidequest → Google/Apple) through a private subscription link from the profile dialog. Google refreshes subscribed calendars every few hours.
 - A web app can install as an app and provide Android icon shortcuts, but a glanceable iPhone or Android home-screen widget requires native app/widget work.
 - This is a static frontend. A publishable key is expected in the public build; RLS and Auth must remain enabled in Supabase.
